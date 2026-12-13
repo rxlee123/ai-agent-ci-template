@@ -58,7 +58,7 @@ Install [uv](https://docs.astral.sh/uv/) and Git, then review [`.cursor/mcp.json
 
 Try [all eight free browser tools](https://rxlee123.github.io/tools/) — zero-CDN and usable without an account. Especially [Tool #8: CI & MCP Config Builder](https://rxlee123.github.io/tools/agent-ci-config-builder.html), which generates client configuration for the live servers.
 
-Use the ready-to-copy [`.mcp.json.example`](.mcp.json.example) for all five live Official MCP Registry + GHCR Docker servers:
+Use the ready-to-copy [`.mcp.json.example`](.mcp.json.example) for all seven live Official MCP Registry + GHCR Docker servers:
 
 | Registry name | GHCR image |
 | --- | --- |
@@ -67,6 +67,8 @@ Use the ready-to-copy [`.mcp.json.example`](.mcp.json.example) for all five live
 | `io.github.rxlee123/rag-eval-mcp-server` | `ghcr.io/rxlee123/rag-eval-mcp-server:1.0.0` |
 | `io.github.rxlee123/mcp-migration-report` | `ghcr.io/rxlee123/mcp-migration-report:1.0.1` |
 | `io.github.rxlee123/repomemguard` | `ghcr.io/rxlee123/repomemguard:1.0.0` |
+| `io.github.rxlee123/llm-cost-mcp-server` | `ghcr.io/rxlee123/llm-cost-mcp-server:1.0.0` |
+| `io.github.rxlee123/prompt-diff-mcp-server` | `ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.0` |
 
 [RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [MCP Guard ($15)](https://rxlee3.gumroad.com/l/qbytca) · [5-in-1 Engineering Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
 
