@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agent-ci": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/rxlee123/agent-ci-mcp-server@v1.0.0", "agent-ci-mcp"]
+    }
+  }
+}

@@ -1,0 +1,2 @@
+pytest>=8,<10
+agent-ci-mcp @ https://github.com/rxlee123/agent-ci-mcp-server/releases/download/v1.0.0/agent_ci_mcp-1.0.0-py3-none-any.whl#sha256=2595309b05e6a74c0c7da6c0d64c90693eeb8661858841bfcffd863f455dc00a

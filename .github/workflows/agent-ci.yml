@@ -1,0 +1,43 @@
+name: Agent CI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r requirements-dev.txt
+      - run: make check
+      - name: MCP contract
+        uses: rxlee123/mcp-contract-lint-action@d4ac6cf1ba295ba2ea21836bb2666cb7f86280f8 # v1
+        with:
+          manifest-file: examples/tools-manifest.json
+          baseline-file: examples/tools-baseline.json
+      - name: LLM budget
+        uses: rxlee123/llm-cost-gate-action@473dc4a8adf798e494ccb2ebc0f62221c911061a # v1
+        with:
+          trace-file: examples/llm-traces.jsonl
+          max-total-cost-usd: '0.01'
+          max-retry-ratio: '0.25'
+      - name: Retrieval quality
+        uses: rxlee123/rag-eval-action@3b5fa326e47560d0f2430fe74f49b473a3d6d666 # v1
+        with:
+          eval-file: examples/rag-eval.jsonl
+          top-k: '5'
+          min-recall-at-k: '0.80'
+          min-mrr: '0.70'
+          min-ndcg-at-k: '0.75'
+      - name: Prompt output drift
+        uses: rxlee123/prompt-diff-action@cd08153102c2f63e992a67b9879fb51974258f4b # v1
+        with:
+          schema-file: examples/schema.json
+          baseline-file: examples/baseline.jsonl
+          candidate-file: examples/candidate.jsonl
+          fail-on-regression: 'true'

@@ -1,0 +1,52 @@
+# Production AI Agent & MCP CI/CD Starter Template
+
+**[Use this template](https://github.com/rxlee123/ai-agent-ci-template/generate)** to run four regression gates and a real MCP stdio check on each push and pull request. Start with recorded JSON, not API keys. No paid service, model calls or deployment permissions required.
+
+## Run locally
+
+Clone your new repo, then run from its root (Python 3.12, GNU Make, Bash):
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements-dev.txt
+make check
+```
+
+Installation downloads pytest and the hash-checked [Agent CI MCP Server v1.0.0](https://github.com/rxlee123/agent-ci-mcp-server/releases/tag/v1.0.0) wheel. After installation, checks run offline. With only Python installed, `make gates` runs the four standalone checks.
+
+## Replace the sample data
+
+| Command | Files in `examples/` | Merge criteria |
+| --- | --- | --- |
+| `make cost` | `llm-traces.jsonl` — one model call per row; share request IDs across retries | Estimated total ≤ $0.01; retries ≤ 25% of calls |
+| `make rag` | `rag-eval.jsonl` — expected document IDs and ranked results by query | Recall@5 ≥ 0.80, MRR ≥ 0.70, nDCG@5 ≥ 0.75 |
+| `make prompt` | `schema.json`, `baseline.jsonl`, `candidate.jsonl` — structured responses in the same order | No candidate schema errors, missing keys, enum flips, type or count drift |
+| `make contract` | `tools-baseline.json`, `tools-manifest.json` — MCP tools/list snapshots | No schema lint errors or detected breaking changes |
+| `make server` | Same manifests sent to the installed MCP server | Verify initialize, discover four tools and call `lint_mcp_manifest` successfully |
+
+See a deliberately broken prompt run (expected exit code **1**):
+
+```bash
+python3 src/prompt_diff_action.py examples/schema.json examples/baseline.jsonl examples/regression.jsonl
+```
+
+Use sanitized fixtures only. Reports are written to local JSON files or the Actions summary. Baselines are reviewed snapshots, not automatically refreshed. The retrieval check uses fixed floors, not a paired statistical test. Pricing is illustrative: set `PRICING_FILE` locally and `pricing-file` in the cost action for your own rates. Prompt diff validates a [documented schema subset](https://github.com/rxlee123/prompt-diff-action), not semantic equivalence. The server smoke test checks the bundled evaluator, not a production endpoint.
+
+## GitHub Actions and client setup
+
+Enable Actions in the new repo and push a change. [The workflow](.github/workflows/agent-ci.yml) runs `make check`, then four SHA-pinned Actions with step summaries. Update thresholds in both [Makefile](Makefile) and the workflow. To block merges, require the `checks` job in your branch rules. This starter does not deploy automatically.
+
+Install [uv](https://docs.astral.sh/uv/) and Git, then review [`.cursor/mcp.json`](.cursor/mcp.json) or merge [`claude_desktop_config.json`](claude_desktop_config.json) into your Claude Desktop settings. Restart the client with `uvx` on its PATH. First launch fetches the [server](https://github.com/rxlee123/agent-ci-mcp-server). Ask the client to call `lint_mcp_manifest` with the contents of `examples/tools-manifest.json` as `manifest`. Only share data appropriate for your client.
+
+## Explore the tools
+
+[Visit RannyX](https://rxlee123.github.io/) · [Try all five browser tools](https://rxlee123.github.io/tools/) · [Get the optional 5-in-1 Engineering Suite on Gumroad — $39](https://rxlee3.gumroad.com/l/qklfjg)
+
+- [Agent & Prompt Eval Diff](https://rxlee123.github.io/tools/agent-eval-diff.html)
+- [Agent Trace Waterfall](https://rxlee123.github.io/tools/agent-trace-waterfall.html)
+- [LLM Cost Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html)
+- [RAG Eval Sandbox](https://rxlee123.github.io/tools/rag-eval-sandbox.html)
+- [MCP Schema Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html)
+
+[MIT](LICENSE). Scripts, tests and examples adapted from RannyX’s MIT [cost](https://github.com/rxlee123/llm-cost-gate-action), [retrieval](https://github.com/rxlee123/rag-eval-action), [prompt](https://github.com/rxlee123/prompt-diff-action) and [contract](https://github.com/rxlee123/mcp-contract-lint-action) Actions at the workflow revisions. Built with AI assistance.
