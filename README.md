@@ -65,11 +65,11 @@ Use the ready-to-copy [`.mcp.json.example`](.mcp.json.example) for all ten live 
 | `io.github.rxlee123/agent-ci-mcp-server` | `ghcr.io/rxlee123/agent-ci-mcp-server:1.0.2` |
 | `io.github.rxlee123/mcp-guard-mcp-server` | `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.1` |
 | `io.github.rxlee123/rag-eval-mcp-server` | `ghcr.io/rxlee123/rag-eval-mcp-server:1.0.2` |
-| `io.github.rxlee123/mcp-migration-report` | `ghcr.io/rxlee123/mcp-migration-report:1.0.3` |
-| `io.github.rxlee123/repomemguard` | `ghcr.io/rxlee123/repomemguard:1.0.1` |
-| `io.github.rxlee123/llm-cost-mcp-server` | `ghcr.io/rxlee123/llm-cost-mcp-server:1.0.1` |
+| `io.github.rxlee123/mcp-migration-report` | `ghcr.io/rxlee123/mcp-migration-report:1.0.4` |
+| `io.github.rxlee123/repomemguard` | `ghcr.io/rxlee123/repomemguard:1.0.2` |
+| `io.github.rxlee123/llm-cost-mcp-server` | `ghcr.io/rxlee123/llm-cost-mcp-server:1.0.2` |
 | `io.github.rxlee123/prompt-diff-mcp-server` | `ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.1` |
-| `io.github.rxlee123/agent-trace-mcp-server` | `ghcr.io/rxlee123/agent-trace-mcp-server:1.0.2` |
+| `io.github.rxlee123/agent-trace-mcp-server` | `ghcr.io/rxlee123/agent-trace-mcp-server:1.0.3` |
 | `io.github.rxlee123/mcp-server-starter-core` | `ghcr.io/rxlee123/mcp-server-starter-core:1.0.4` |
 | `io.github.rxlee123/agent-eval-mcp-server` | `ghcr.io/rxlee123/agent-eval-mcp-server:1.0.4` |
 
