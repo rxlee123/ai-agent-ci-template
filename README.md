@@ -41,22 +41,33 @@ Install [uv](https://docs.astral.sh/uv/) and Git, then review [`.cursor/mcp.json
 
 ## Explore the tools
 
-[Visit RannyX](https://rxlee123.github.io/) · [Try all five browser tools](https://rxlee123.github.io/tools/) · [Get the optional 5-in-1 Engineering Suite on Gumroad — $39](https://rxlee3.gumroad.com/l/qklfjg)
+[Visit RannyX](https://rxlee123.github.io/) · [Try all eight browser tools](https://rxlee123.github.io/tools/) · [Get the optional 5-in-1 Engineering Suite on Gumroad — $39](https://rxlee3.gumroad.com/l/qklfjg)
 
 - [Agent & Prompt Eval Diff](https://rxlee123.github.io/tools/agent-eval-diff.html)
 - [Agent Trace Waterfall](https://rxlee123.github.io/tools/agent-trace-waterfall.html)
 - [LLM Cost Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html)
 - [RAG Eval Sandbox](https://rxlee123.github.io/tools/rag-eval-sandbox.html)
 - [MCP Schema Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html)
+- [MCP Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html)
+- [Prompt Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html)
+- [CI & MCP Config Builder](https://rxlee123.github.io/tools/agent-ci-config-builder.html)
 
 [MIT](LICENSE). Scripts, tests and examples adapted from RannyX’s MIT [cost](https://github.com/rxlee123/llm-cost-gate-action), [retrieval](https://github.com/rxlee123/rag-eval-action), [prompt](https://github.com/rxlee123/prompt-diff-action) and [contract](https://github.com/rxlee123/mcp-contract-lint-action) Actions at the workflow revisions. Built with AI assistance.
 
 ## RannyX tools, servers & services
 
-Try [full seven-tool directory](https://rxlee123.github.io/tools/) or browse the [full seven-tool directory](https://rxlee123.github.io/tools/) — free browser tools with no CDN dependencies.
+Try [all eight free browser tools](https://rxlee123.github.io/tools/) — zero-CDN and usable without an account. Especially [Tool #8: CI & MCP Config Builder](https://rxlee123.github.io/tools/agent-ci-config-builder.html), which generates client configuration for the live servers.
 
-Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) (`io.github.rxlee123/agent-ci-mcp-server`, `ghcr.io/rxlee123/agent-ci-mcp-server`), [mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server) (`io.github.rxlee123/mcp-guard-mcp-server`, `ghcr.io/rxlee123/mcp-guard-mcp-server`), and [rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server) (`io.github.rxlee123/rag-eval-mcp-server`, `ghcr.io/rxlee123/rag-eval-mcp-server`).
+Use the ready-to-copy [`.mcp.json.example`](.mcp.json.example) for all five live Official MCP Registry + GHCR Docker servers:
 
-[RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [AI Agent & MCP Engineering Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg) · [Complete 5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
+| Registry name | GHCR image |
+| --- | --- |
+| `io.github.rxlee123/agent-ci-mcp-server` | `ghcr.io/rxlee123/agent-ci-mcp-server:1.0.0` |
+| `io.github.rxlee123/mcp-guard-mcp-server` | `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.0` |
+| `io.github.rxlee123/rag-eval-mcp-server` | `ghcr.io/rxlee123/rag-eval-mcp-server:1.0.0` |
+| `io.github.rxlee123/mcp-migration-report` | `ghcr.io/rxlee123/mcp-migration-report:1.0.1` |
+| `io.github.rxlee123/repomemguard` | `ghcr.io/rxlee123/repomemguard:1.0.0` |
+
+[RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [MCP Guard ($15)](https://rxlee3.gumroad.com/l/qbytca) · [5-in-1 Engineering Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
 
 <!-- RannyX ecosystem links -->
