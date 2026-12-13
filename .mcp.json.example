@@ -2,7 +2,7 @@
   "mcpServers": {
     "agent-ci": {
       "command": "docker",
-      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/agent-ci-mcp-server:1.0.1"]
+      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/agent-ci-mcp-server:1.0.2"]
     },
     "mcp-guard": {
       "command": "docker",
@@ -10,11 +10,11 @@
     },
     "rag-eval": {
       "command": "docker",
-      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/rag-eval-mcp-server:1.0.1"]
+      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/rag-eval-mcp-server:1.0.2"]
     },
     "mcp-migration-report": {
       "command": "docker",
-      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/mcp-migration-report:1.0.2"]
+      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/mcp-migration-report:1.0.3"]
     },
     "repomemguard": {
       "command": "docker",
@@ -30,15 +30,15 @@
     },
     "agent-trace": {
       "command": "docker",
-      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/agent-trace-mcp-server:1.0.1"]
+      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/agent-trace-mcp-server:1.0.2"]
     },
     "mcp-server-starter": {
       "command": "docker",
-      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/mcp-server-starter-core:1.0.1"]
+      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/mcp-server-starter-core:1.0.2"]
     },
     "agent-eval": {
       "command": "docker",
-      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/agent-eval-mcp-server:1.0.2"]
+      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/agent-eval-mcp-server:1.0.3"]
     }
   }
 }
