@@ -50,3 +50,13 @@ Install [uv](https://docs.astral.sh/uv/) and Git, then review [`.cursor/mcp.json
 - [MCP Schema Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html)
 
 [MIT](LICENSE). Scripts, tests and examples adapted from RannyX’s MIT [cost](https://github.com/rxlee123/llm-cost-gate-action), [retrieval](https://github.com/rxlee123/rag-eval-action), [prompt](https://github.com/rxlee123/prompt-diff-action) and [contract](https://github.com/rxlee123/mcp-contract-lint-action) Actions at the workflow revisions. Built with AI assistance.
+
+## RannyX tools, servers & services
+
+Try [full seven-tool directory](https://rxlee123.github.io/tools/) or browse the [full seven-tool directory](https://rxlee123.github.io/tools/) — free browser tools with no CDN dependencies.
+
+Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) (`io.github.rxlee123/agent-ci-mcp-server`, `ghcr.io/rxlee123/agent-ci-mcp-server`), [mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server) (`io.github.rxlee123/mcp-guard-mcp-server`, `ghcr.io/rxlee123/mcp-guard-mcp-server`), and [rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server) (`io.github.rxlee123/rag-eval-mcp-server`, `ghcr.io/rxlee123/rag-eval-mcp-server`).
+
+[RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [AI Agent & MCP Engineering Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg) · [Complete 5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
+
+<!-- RannyX ecosystem links -->
