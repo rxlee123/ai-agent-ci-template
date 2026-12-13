@@ -17,5 +17,6 @@ def test_mcp_example_lists_all_official_registry_images():
         'ghcr.io/rxlee123/repomemguard:1.0.0',
         'ghcr.io/rxlee123/llm-cost-mcp-server:1.0.0',
         'ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.0',
+        'ghcr.io/rxlee123/agent-trace-mcp-server:1.0.0',
     }
-    assert len(servers) == 7
+    assert len(servers) == 8

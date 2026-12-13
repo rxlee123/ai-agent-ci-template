@@ -27,6 +27,10 @@
     "prompt-diff": {
       "command": "docker",
       "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.0"]
+    },
+    "agent-trace": {
+      "command": "docker",
+      "args": ["run", "--rm", "-i", "ghcr.io/rxlee123/agent-trace-mcp-server:1.0.0"]
     }
   }
 }
