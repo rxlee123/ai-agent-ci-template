@@ -70,8 +70,8 @@ Use the ready-to-copy [`.mcp.json.example`](.mcp.json.example) for all ten live 
 | `io.github.rxlee123/llm-cost-mcp-server` | `ghcr.io/rxlee123/llm-cost-mcp-server:1.0.1` |
 | `io.github.rxlee123/prompt-diff-mcp-server` | `ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.1` |
 | `io.github.rxlee123/agent-trace-mcp-server` | `ghcr.io/rxlee123/agent-trace-mcp-server:1.0.2` |
-| `io.github.rxlee123/mcp-server-starter-core` | `ghcr.io/rxlee123/mcp-server-starter-core:1.0.3` |
-| `io.github.rxlee123/agent-eval-mcp-server` | `ghcr.io/rxlee123/agent-eval-mcp-server:1.0.3` |
+| `io.github.rxlee123/mcp-server-starter-core` | `ghcr.io/rxlee123/mcp-server-starter-core:1.0.4` |
+| `io.github.rxlee123/agent-eval-mcp-server` | `ghcr.io/rxlee123/agent-eval-mcp-server:1.0.4` |
 
 [RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [MCP Guard ($15)](https://rxlee3.gumroad.com/l/qbytca) · [5-in-1 Engineering Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
 
