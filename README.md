@@ -39,6 +39,8 @@ Enable Actions in the new repo and push a change. [The workflow](.github/workflo
 
 Install [uv](https://docs.astral.sh/uv/) and Git, then review [`.cursor/mcp.json`](.cursor/mcp.json) or merge [`claude_desktop_config.json`](claude_desktop_config.json) into your Claude Desktop settings. Restart the client with `uvx` on its PATH. First launch fetches the [server](https://github.com/rxlee123/agent-ci-mcp-server). Ask the client to call `lint_mcp_manifest` with the contents of `examples/tools-manifest.json` as `manifest`. Only share data appropriate for your client.
 
+Prefer Docker? Download the [MCP client config generator](https://gist.github.com/rxlee123/cfa4d60e3a15b285dba38f2f7d2155d0) and run `python3 mcp_client_config_gen.py --client vscode --servers agent-ci,agent-eval` to generate entries for `.vscode/mcp.json`. Merge them into your existing `servers` object.
+
 ## Explore the tools
 
 [Visit RannyX](https://rxlee123.github.io/) · [Try all eight browser tools](https://rxlee123.github.io/tools/) · [Get the optional 5-in-1 Engineering Suite on Gumroad — $39](https://rxlee3.gumroad.com/l/qklfjg)
