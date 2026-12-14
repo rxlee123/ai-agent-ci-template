@@ -52,6 +52,7 @@ Prefer Docker? Download the [MCP client config generator](https://gist.github.co
 - [MCP Schema Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html)
 - [MCP Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html)
 - [Prompt Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html)
+- [AI Agent SLO & Error-Budget Calculator](https://rxlee123.github.io/tools/agent-slo-error-budget.html) — translate a reliability target into an allowed failure count.
 - [CI & MCP Config Builder](https://rxlee123.github.io/tools/agent-ci-config-builder.html)
 
 [MIT](LICENSE). Scripts, tests and examples adapted from RannyX’s MIT [cost](https://github.com/rxlee123/llm-cost-gate-action), [retrieval](https://github.com/rxlee123/rag-eval-action), [prompt](https://github.com/rxlee123/prompt-diff-action) and [contract](https://github.com/rxlee123/mcp-contract-lint-action) Actions at the workflow revisions. Built with AI assistance.
