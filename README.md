@@ -75,4 +75,6 @@ Use the ready-to-copy [`.mcp.json.example`](.mcp.json.example) for all ten live 
 
 [RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [MCP Guard ($15)](https://rxlee3.gumroad.com/l/qbytca) · [5-in-1 Engineering Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
 
+The [7-in-1 All-Access Suite ($49)](https://rxlee3.gumroad.com/l/memccg) adds AgentTrace and PromptDiff. Save $80 compared with buying all seven kits separately.
+
 <!-- RannyX ecosystem links -->
